@@ -1,0 +1,20 @@
+AGROLINK MOÇAMBIQUE — V19.1.5 (REVISÃO DE COMPATIBILIDADE)
+
+Esta pasta contém o projecto V19.1.5 actualizado para compatibilidade do suporte.
+
+ANTES DE PUBLICAR:
+1. Ler RELATORIO-REVISAO-V19-1-5-COMPATIBILIDADE-SUPORTE.md.
+2. Fazer backup do Supabase.
+3. Aplicar no projecto de desenvolvimento:
+   supabase/20261206_v19_1_5_compatibilidade_suporte.sql
+4. Testar com agricultor, comprador, administrador principal e administrador secundário.
+5. Só depois publicar o frontend.
+
+IMPORTANTE:
+Não aplicar a antiga secção de suporte de
+supabase/20261120_v19_1_assistencia_aprovacao_admin.sql
+na base de dados actual. Ela usa uma estrutura diferente (user_id e
+support_ticket_messages). A migração nova preserva requester_id,
+support_messages e support_ticket_events.
+
+O projecto continua em HTML/CSS/JavaScript puro com Supabase.

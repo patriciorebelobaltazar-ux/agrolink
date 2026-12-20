@@ -1,0 +1,19 @@
+AGROLINK MOÇAMBIQUE — V19.1.4
+Melhorias visuais e de acessibilidade
+
+ALTERAÇÕES
+1. O botão «Adicionar transporte (opcional)» recebeu destaque visual na identidade AgroLink: fundo verde, contraste branco, detalhe amarelo e símbolo +/− conforme abre ou fecha a secção.
+2. O botão mantém o comportamento existente e continua a abrir/ocultar as opções sem alterar cálculos, tarifários ou regras de transporte.
+3. Melhorado o foco visível por teclado e a apresentação dos botões desactivados.
+4. Melhorada a experiência em ecrãs pequenos: botão de transporte ocupa a largura disponível, modais adaptam-se ao telemóvel e áreas de formulário ficam mais confortáveis.
+5. Textareas permitem ajuste vertical e os campos desactivados indicam visualmente que não podem ser editados.
+
+VALIDAÇÃO EXECUTADA
+- node --check js/quotes.js: aprovado.
+- node --check js/app.js: aprovado.
+- node --check js/pages.js: aprovado.
+- Verificação de integridade do ZIP após empacotamento: executada.
+
+LIMITES
+- Não foram alteradas migrações SQL, permissões, pagamentos, valores, cálculos, autenticação ou regras de negócio.
+- As melhorias foram verificadas estaticamente; ainda precisam de teste visual no navegador e no telemóvel.

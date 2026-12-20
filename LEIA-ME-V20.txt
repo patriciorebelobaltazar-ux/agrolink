@@ -1,0 +1,6 @@
+AGROLINK MOÇAMBIQUE — V20 (CONFORMIDADE)
+Leia primeiro: legal-conformidade/AUDITORIA-CONFORMIDADE-V20.md (estado de cada pedido e ordem de publicação).
+1. Backup do Supabase e aplicar, por ordem, supabase/20261218_v20_conformidade_privacidade.sql e supabase/20261219_v20_mensalidade_vencida_bloqueio.sql no projecto de desenvolvimento.
+2. Preencher js/config.js (entidade legal/NUIT, e-mails, subcontratantes) e resolver os [A CONFIRMAR] (a amarelo no site).
+3. Testar; só depois publicar o frontend.
+Texto legal = texto-base: rever com advogado moçambicano.

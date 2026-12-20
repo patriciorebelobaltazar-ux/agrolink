@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Plataforma B2B que liga produtores agrícolas a compradores em Moçambique.">
+  <meta name="theme-color" content="#16452D">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="robots" content="index, follow, noai, noimageai">
+  <!-- Política de segurança de conteúdo. Se mudar o projecto Supabase ou o CDN, actualize connect-src/script-src.
+       frame-ancestors (anti-clickjacking) não funciona em <meta>: configurar também como cabeçalho HTTP no alojamento. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://neukdxoiundrekaorheh.supabase.co; connect-src 'self' https://neukdxoiundrekaorheh.supabase.co; frame-src https://www.google.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <title>AgroLink Moçambique</title>
+  <link rel="icon" type="image/png" href="img/logo-icon.png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#app" data-skip>Saltar para o conteúdo</a>
+  <header>
+    <div class="bar">
+      <a class="brand" href="#" data-view="catalog">
+        <img class="brand-icon" src="img/logo-icon.png" alt="" width="38" height="38">
+        <span class="logo">Agro<b>Link</b> Moçambique</span>
+      </a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">☰</button>
+      <nav id="nav" aria-label="Navegação principal"></nav>
+    </div>
+  </header>
+
+  <main id="app" tabindex="-1"><noscript>Active o JavaScript para usar o AgroLink.</noscript></main>
+
+  <footer class="site-footer">
+    <div class="foot">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <img src="img/logo-icon.png" alt="" width="42" height="42">
+          <div>
+            <strong>AgroLink Moçambique</strong>
+            <p>Ligamos produtores agrícolas aos mercados.</p>
+          </div>
+        </div>
+        <div class="footer-column">
+          <strong>Informação</strong>
+          <a href="#" data-legal="terms">Termos de Uso</a>
+          <a href="#" data-legal="privacy">Política de Privacidade</a>
+          <a href="#" data-legal="refund">Política de Reembolso</a>
+          <a href="#" data-legal="cookies">Política de Cookies</a>
+          <a href="#" data-legal="subprocessors">Subcontratantes</a>
+          <a href="#" data-legal="copyright">Direitos de autor e licenças</a>
+          <button type="button" class="link footer-link" data-consent="open">Preferências de cookies</button>
+        </div>
+        <div class="footer-column">
+          <strong>Comunidade</strong>
+          <a href="https://web.facebook.com/profile.php?id=61596495548941" target="_blank" rel="noopener noreferrer">Facebook AgroLink<span class="sr-only"> (abre noutra janela)</span></a>
+          <a href="https://www.youtube.com/@AgroLinkMoz" target="_blank" rel="noopener noreferrer">Tutoriais no YouTube<span class="sr-only"> (abre noutra janela)</span></a>
+          <a href="#" data-view="contacts">Contactos e localização</a>
+        </div>
+        <div class="footer-column footer-partner">
+          <strong>Parceria tecnológica</strong>
+          <span>Moz Control Bussins</span>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <small id="copy"></small>
+        <span>Plataforma digital para o agronegócio moçambicano</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Supabase JavaScript SDK 2.119.0 (MIT), alojado no próprio site (sem CDN, sem rastreio de terceiros).
+       Licenças em js/vendor/LICENSES-THIRD-PARTY.txt. Para actualizar: ver legal-conformidade/LICENCAS-E-TERCEIROS.md. -->
+  <script src="js/vendor/supabase-js-2.119.0.min.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/vendor/jspdf-4.2.1.umd.min.js"></script>
+  <script src="js/consent.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/pages.js"></script>
+  <script src="js/quotes.js"></script>
+  <script src="js/privacy.js"></script>
+  <script src="js/reports.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
